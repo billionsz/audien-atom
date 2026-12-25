@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://audien-atom.onrender.com/sitemap.xml
