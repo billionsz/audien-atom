@@ -1,0 +1,27 @@
+{
+  "file": "/workspace/billionsz-batch-5/sites/audien-atom/index.html",
+  "title": "Audien Atom™ | USA Website",
+  "wordCount": 1654,
+  "dashes": {
+    "total": 0,
+    "em": 0,
+    "en": 0,
+    "spacedHyphen": 0
+  },
+  "bannedCount": 0,
+  "bannedHits": [],
+  "missingFullStopCount": 0,
+  "missingFullStop": [],
+  "prefixDupsCount": 0,
+  "prefixDups": [],
+  "missingImagesCount": 0,
+  "missingImages": [],
+  "maxSiblingOverlap": 3.1,
+  "maxOverlapSibling": "audien-hearing",
+  "identicalSents": 9,
+  "identicalSamples": [
+    "audien-hearing: advertising disclosure we may earn a commission when you buy through links on th",
+    "eng-audien: advertising disclosure we may earn a commission when you buy through links on th",
+    "usa-audien: advertising disclosure we may earn a commission when you buy through links on th"
+  ]
+}
